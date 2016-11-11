@@ -93,8 +93,8 @@ print(group)
 計算數列行數
 
 data3 = open("w6_group.txt").read()
-#data3 = open("w6_list.txt").read()
-#print(data3)
+data3 = open("w6_list.txt").read()
+print(data3)
 group = data3.splitlines()
 print(len(group))
 加上len就可以計算行數
@@ -102,8 +102,8 @@ print(len(group))
 印出第一行
 
 data3 = open("w6_group.txt").read()
-#data3 = open("w6_list.txt").read()
-#print(data3)
+data3 = open("w6_list.txt").read()
+print(data3)
 group = data3.splitlines()
 print(len(group))
 print(group[0])
@@ -111,34 +111,34 @@ print(group[0])
 FOR迴圈
 
 data3 = open("w6_group.txt").read()
-#data3 = open("w6_list.txt").read()
-#print(data3)
+data3 = open("w6_list.txt").read()
+print(data3)
 group = data3.splitlines()
-#print(len(group))
+print(len(group))
 for i in group:
 print(i)
 #w6.
 印出分組成員名單
 全部程式為:
 data3 = open("w6_group.txt").read()
-#data3 = open("w6_list.txt").read()
-#print(data3)
+data3 = open("w6_list.txt").read()
+print(data3)
 group = data3.splitlines()
-#print(len(group))
-# 希望將分組資料轉為學員數列, 令為變數名稱 result_g
+print(len(group))
+希望將分組資料轉為學員數列, 令為變數名稱 result_g
 result_g = []
-# 已經註冊者數列設為 registered
+已經註冊者數列設為 registered
 registered = open("w6_list.txt").read()
 registered = registered.splitlines()
 print(registered)
 '''
 for line in group:
-# 去除每一行最後的空白成員
+去除每一行最後的空白成員
 sline = line.split(",")
-# 再將各組拆成個別組員後, 串成 result_g
+再將各組拆成個別組員後, 串成 result_g
 for m in sline:
 result_g.append(m)
-#container3 <= len(sline)
+container3 <= len(sline)
 '''
 每一個sline是一個數列，把sline拆成個別的
 
