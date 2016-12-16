@@ -46,6 +46,7 @@ cd cpa (在哪個文件做事就cd至那文件)
 
 10.git push origin  ..推回網頁(origin表示原網頁)
 
+11.當版本上傳後 github pages 無法正確更新, 試著 git rm -f -r plugin/liquid_tags/test_data 後提交推送.
 #w4.
 
 ((組員進行分組
